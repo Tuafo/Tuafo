@@ -1,6 +1,6 @@
 # Hey there, I'm Thiago :wave:
 
-<img src="https://github.com/Tuafo/Tuafo/blob/main/Hello%20World!.gif" alt="Hello world" width="400">
+<img src="https://github.com/Tuafo/Tuafo/blob/main/Hello%20World!.gif" alt="Hello world">
 
 **Full-stack developer · Python · TypeScript · Rust** — Juiz de Fora, Brazil (open to remote)
 
